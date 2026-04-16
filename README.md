@@ -1,4 +1,4 @@
-# Hi, I'm Mayank 👋  
+# Hi, I'm Mayank Dhingra 👋  
 💻 DSA Enthusiast | 🚀 Developer  
 
 # 💫 About Me:
